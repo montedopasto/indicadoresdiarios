@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T05:14:59.860Z",
+  "generatedAt": "2026-12-20T00:58:59.992Z",
   "totalAnimals": 5045,
   "male": {
     "averageWeightKg": 402.4,
@@ -418,6 +418,16 @@
     },
     {
       "day": "2026-12-19",
+      "totalAnimals": 5045,
+      "male": {
+        "averageGmdKgDay": 1.42
+      },
+      "female": {
+        "averageGmdKgDay": 0.99
+      }
+    },
+    {
+      "day": "2026-12-20",
       "totalAnimals": 5045,
       "male": {
         "averageGmdKgDay": 1.42
