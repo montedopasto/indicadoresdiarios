@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T19:02:45.140Z",
+  "generatedAt": "2026-12-29T02:58:24.682Z",
   "totalAnimals": 4890,
   "male": {
     "averageWeightKg": 382.8,
     "averageGmdKgDay": 1.41,
-    "averageAgeMonths": 11.9
+    "averageAgeMonths": 12
   },
   "female": {
     "averageWeightKg": 310.6,
@@ -13,15 +13,15 @@
     "averageAgeMonths": 12.1
   },
   "previous": {
-    "totalAnimals": 4830,
+    "totalAnimals": 4890,
     "male": {
-      "averageWeightKg": 386.3,
+      "averageWeightKg": 382.8,
       "averageGmdKgDay": 1.41,
-      "averageAgeMonths": 12
+      "averageAgeMonths": 11.9
     },
     "female": {
-      "averageWeightKg": 310.5,
-      "averageGmdKgDay": 0.99,
+      "averageWeightKg": 310.6,
+      "averageGmdKgDay": 1.01,
       "averageAgeMonths": 12.1
     }
   },
@@ -508,6 +508,16 @@
     },
     {
       "day": "2026-12-28",
+      "totalAnimals": 4890,
+      "male": {
+        "averageGmdKgDay": 1.41
+      },
+      "female": {
+        "averageGmdKgDay": 1.01
+      }
+    },
+    {
+      "day": "2026-12-29",
       "totalAnimals": 4890,
       "male": {
         "averageGmdKgDay": 1.41
